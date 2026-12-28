@@ -1,0 +1,20 @@
+veri,grup,olcut,SIFT,ORB,SIFT piksel F1,ORB piksel F1
+comofod,TÜM sahteler,tespit,%78 [%72–84] (141/180),%79 [%73–85] (143/180),0.508,0.292
+comofod,sahte: öteleme,tespit,%78 [%62–88] (28/36),%86 [%71–94] (31/36),0.483,0.275
+comofod,sahte: döndürme,tespit,%82 [%68–91] (33/40),%70 [%55–82] (28/40),0.564,0.257
+comofod,sahte: ölçekleme,tespit,%60 [%44–74] (21/35),%83 [%67–92] (29/35),0.351,0.258
+comofod,sahte: bozma,tespit,%91 [%76–97] (30/33),%88 [%73–95] (29/33),0.617,0.392
+comofod,sahte: birleşik,tespit,%81 [%65–90] (29/36),%72 [%56–84] (26/36),0.521,0.287
+comofod,"sahte, bölge küçük (<1500 px)",tespit,%52 [%38–67] (22/42),%57 [%42–71] (24/42),0.172,0.04
+comofod,"sahte, bölge orta (1500–5000 px)",tespit,%79 [%69–87] (65/82),%80 [%71–88] (66/82),0.462,0.218
+comofod,"sahte, bölge büyük (>5000 px)",tespit,%96 [%88–99] (54/56),%95 [%85–98] (53/56),0.827,0.588
+comofod,orijinaller,yanlış alarm,%21 [%15–27] (37/180),%43 [%36–51] (78/180),,
+kontrollü,TÜM kopya + silme,tespit,%87 [%86–89] (1102/1260),%83 [%81–85] (1045/1260),0.584,0.262
+kontrollü,kopya 0°,tespit,%91 [%86–94] (164/180),%83 [%77–88] (150/180),0.632,0.271
+kontrollü,kopya 10°,tespit,%82 [%75–87] (147/180),%78 [%72–84] (141/180),0.544,0.232
+kontrollü,kopya 30°,tespit,%89 [%84–93] (161/180),%86 [%80–90] (155/180),0.59,0.258
+kontrollü,kopya ölçek 0.9,tespit,%78 [%72–84] (141/180),%74 [%67–80] (133/180),0.498,0.174
+kontrollü,kopya ölçek 1.1,tespit,%89 [%83–93] (160/180),%82 [%76–87] (148/180),0.588,0.244
+kontrollü,silme,tespit,%91 [%88–94] (329/360),%88 [%85–91] (318/360),0.617,0.328
+kontrollü,orijinal,yanlış alarm,%16 [%11–22] (29/180),%43 [%36–51] (78/180),,
+kontrollü,dışarıdan ekleme,yanlış alarm,%15 [%12–19] (55/360),%46 [%40–51] (164/360),,

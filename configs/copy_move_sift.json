@@ -1,0 +1,26 @@
+{
+  "params": {
+    "detector": "sift",
+    "n_features": 0,
+    "sift_contrast": 0.01,
+    "ratio": 0.5,
+    "k": 10,
+    "min_distance": 20.0,
+    "ransac_thresh": 4.0,
+    "min_inliers": 8,
+    "max_transforms": 3,
+    "mask_dilate": 15
+  },
+  "selected_on": "development set",
+  "dev_dir": "data/generated/dev",
+  "comofod_dir": "data/comofod",
+  "n_samples": 220,
+  "dev_summary": {
+    "objective": 0.6879419183925084,
+    "detection_rate": 0.9,
+    "forged_pixel_f1": 0.6614346581915719,
+    "authentic_false_alarm": 0.1,
+    "splicing_false_alarm": 0.125
+  },
+  "sec_per_image": 1.1309788628181825
+}
