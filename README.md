@@ -12,6 +12,17 @@ Bu sistem, fotoğraflardaki manipülasyonları klasik görüntü işleme yöntem
 | Silme (aynı görüntüden parçayla örtme) | SIFT / ORB + g2NN + RANSAC | Karar ve maske |
 | Dışarıdan ekleme (splicing) | ELA (Hata Seviyesi Analizi) | Isı haritası (karar vermez) |
 
+## Örnek çıktı
+
+Telefonla çekilmiş bir fotoğrafta öndeki zambak kopyalanıp aynı fotoğrafın sağ üstüne yapıştırıldı. Bu fotoğraf veri setinden değildir ve sonuç tablolarına dahil edilmemiştir.
+
+| Yüklenen görüntü | SIFT | ORB | ELA |
+|:---:|:---:|:---:|:---:|
+| ![Kopya eklenmiş zambak fotoğrafı](docs/images/lilyum_girdi.png) | ![SIFT eşleşmeleri ve kırmızı maske](docs/images/lilyum_sift.png) | ![ORB eşleşmeleri ve kırmızı maske](docs/images/lilyum_orb.png) | ![ELA ısı haritası](docs/images/lilyum_ela.png) |
+| Sahte fotoğraf | Kopya bulundu: 1 bölge çifti, 28 uyumlu eşleşme | Kopya bulundu: 2 bölge çifti, 70 ve 7 uyumlu eşleşme | Kopya öne çıkmıyor |
+
+Çizgiler eşleşen noktaları, kırmızı alan sistemin maskesini gösterir. ELA'da kopya belirgin değildir, çünkü yapıştırılan parça aynı fotoğraftan gelir ve sıkıştırma geçmişi aynıdır.
+
 ## Veri seti
 
 ### Kaynak: CoMoFoD (internetten alındı)
@@ -61,6 +72,7 @@ goruntu-sahtekarligi-tespiti/
 ├── splits/             geliştirme / test listeleri
 ├── results/            özet sonuç tabloları
 ├── tests/              otomatik testler
+├── docs/images/        README görselleri
 └── requirements.txt
 ```
 
